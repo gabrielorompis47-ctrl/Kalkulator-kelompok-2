@@ -6,15 +6,15 @@ pangkat, akar kuadrat, modulus, serta riwayat perhitungan.
 ## Cara Menjalankan
 1. Pastikan Python 3 sudah terinstal (`python --version`)
 2. Clone repo: `git clone https://github.com/gabrielorompis47-ctrl/kalkulator-python.git`
-3. Masuk folder: `cd kalkulator-python`
+3. Masuk folder: `cd kalkulator-kelompok-2`
 4. Jalankan: `python kalkulator.py`
 5. Pilih menu dengan mengetik nomornya
 
 ## Anggota dan Kontribusi
-Nama Anggota 1 | Menu utama (Maintainer) | README.md, kalkulator.py 
-Nama Anggota 2 | Operasi dasar | operasi.py 
-Nama Anggota 3 | Operasi lanjutan | lanjutan.py 
-Nama Anggota 4 | Validasi input | validasi.py |
-Nama Anggota 5 | Riwayat perhitungan | riwayat.py 
-Nama Anggota 6 | Tampilan | tampilan.py 
-Nama Anggota 7 | Dokumentasi dan tes |test_operasi.py 
+1. Gabrielo Septian Rompis | Menu utama (Maintainer) | README.md, kalkulator.py 
+2. Karen Putri Prasetio Theola | Operasi dasar | operasi.py 
+3. Richardo Reynol Clentin Karamoy | Operasi lanjutan | lanjutan.py 
+4. Lian Christy Felisitas Rattu | Validasi input | validasi.py |
+5. Jonathan Jeremi Imanuel Suoth | Riwayat perhitungan | riwayat.py 
+6. Jessica Arlitha Novena Karongkong | Tampilan | tampilan.py 
+7. Jessica Felice Vricillya | Dokumentasi dan tes |test_operasi.py 
