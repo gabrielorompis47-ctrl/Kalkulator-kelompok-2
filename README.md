@@ -6,7 +6,7 @@ pangkat, akar kuadrat, modulus, serta riwayat perhitungan.
 ## Cara Menjalankan
 1. Pastikan Python 3 sudah terinstal (`python --version`)
 2. Clone repo: `git clone https://github.com/gabrielorompis47-ctrl/Kalkulator-kelompok-2.git`
-3. Masuk folder: `cd kalkulator-kelompok-2`
+3. Masuk folder: `cd Kalkulator-kelompok-2`
 4. Jalankan: `python kalkulator.py`
 5. Pilih menu dengan mengetik nomornya
 
