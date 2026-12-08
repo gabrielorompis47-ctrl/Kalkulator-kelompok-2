@@ -67,7 +67,28 @@ python test_operasi.py
 Dokumentasi Teknis
 
 Flowchart
-(Anggota 5: ganti baris ini dengan flowchart)
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Tampilkan header dan menu]
+    B --> C[/Pengguna memilih menu/]
+    C --> D{Pilihan valid?}
+    D -- Tidak --> C
+    D -- Ya --> E{Menu yang dipilih}
+    E -- "0" --> Z([Selesai])
+    E -- "1 sampai 5 dan 7" --> F[/Input dua angka/]
+    E -- "6" --> K[/Input satu angka/]
+    E -- "8" --> M[Tampilkan riwayat]
+    E -- "9" --> N[Hapus riwayat]
+    F --> G[Hitung dengan fungsi operasi]
+    K --> G
+    G --> H{Terjadi error?}
+    H -- Ya --> I[Tampilkan pesan error]
+    H -- Tidak --> J[Tampilkan hasil dan simpan ke riwayat]
+    I --> B
+    J --> B
+    M --> B
+    N --> B
+```
 
 Penjelasan Flowchart dan Struktur Program
 (Anggota 6: ganti baris ini dengan penjelasan)
