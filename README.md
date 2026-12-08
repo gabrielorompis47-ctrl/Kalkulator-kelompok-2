@@ -115,4 +115,12 @@ Penjelasan Flowchart dan Struktur Program
 
 
 Daftar Kontributor
-(Anggota 7: ganti baris ini dengan tabel kontributor)
+| No | Nama Lengkap | NIM | Link GitHub | Peran | Kontribusi |
+
+| 1 | Gabrielo Septian Rompis | 260211060060 | https://github.com/gabrielorompis47-ctrl | Project Maintainer | Menu utama (`kalkulator.py`), kerangka README |
+| 2 | Karen Putri Prasetio Theola | 260211060032| https://github.com/karentheola | Contributor | Operasi dasar (`operasi.py`) |
+| 3 | Jessica Felice Vricillya | 260211060031 | https://github.com/Jaecaa | Contributor | Dokumentasi dan tes (`test_operasi.py`, `README.md`) |
+| 4 | Lian Christy Felisitas Rattu | 26021060035 | https://github.com/lianrattu | Contributor | Validasi input (`validasi.py`) |
+| 5 | Jonathan Jeremi Imanuel Suoth | 260211060049 | https://github.com/Jonathansuoth | Contributor | Riwayat perhitungan (`riwayat.py`) |
+| 6 | Jessica Arlitha Novena Karongkong | 2602211060030 | https://github.com/jessicakarongkong026-lgtm | Contributor | Tampilan (`tampilan.py`) |
+| 7 | Richardo Reynol Clentin Karamoy | 260211060058| https://github.com/richardokaramoy | Contributor | Operasi lanjutan (`lanjutan.py`) |
