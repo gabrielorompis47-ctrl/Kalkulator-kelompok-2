@@ -91,7 +91,28 @@ flowchart TD
 ```
 
 Penjelasan Flowchart dan Struktur Program
-(Anggota 6: ganti baris ini dengan penjelasan)
+**Alur program**
+
+1. Program dimulai dan menampilkan header serta menu.
+2. Pengguna memasukkan nomor menu. Jika tidak valid, program meminta ulang.
+3. Menu `0` mengakhiri program.
+4. Menu `1` sampai `5` dan `7` meminta dua angka, menu `6` meminta satu angka.
+5. Perhitungan dilakukan oleh fungsi di `operasi.py` atau `lanjutan.py`. Jika terjadi error (misalnya bagi nol), pesan error ditampilkan.
+6. Jika berhasil, hasil ditampilkan dan disimpan ke riwayat.
+7. Menu `8` menampilkan riwayat, menu `9` menghapusnya. Setelah itu program kembali ke menu.
+
+**Struktur program**
+
+| File | Fungsi |
+|---|---|
+| `kalkulator.py` | Program utama: menu dan alur program |
+| `operasi.py` | Tambah, kurang, kali, bagi |
+| `lanjutan.py` | Pangkat, akar kuadrat, modulus |
+| `validasi.py` | Validasi input angka dan pilihan menu |
+| `riwayat.py` | Menyimpan, menampilkan, dan menghapus riwayat |
+| `tampilan.py` | Header, menu, dan format angka |
+| `test_operasi.py` | Tes otomatis fungsi perhitungan |
+
 
 Daftar Kontributor
 (Anggota 7: ganti baris ini dengan tabel kontributor)
