@@ -114,7 +114,8 @@ Penjelasan Flowchart dan Struktur Program
 | `test_operasi.py` | Tes otomatis fungsi perhitungan |
 
 
-Daftar Kontributor
+**Daftar Kontributor**
+
 | No | Nama Lengkap | NIM | Link GitHub | Peran | Kontribusi |
 
 | 1 | Gabrielo Septian Rompis | 260211060060 | https://github.com/gabrielorompis47-ctrl | Project Maintainer | Menu utama (`kalkulator.py`), kerangka README |
