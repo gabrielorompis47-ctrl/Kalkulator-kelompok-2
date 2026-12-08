@@ -35,7 +35,34 @@ Program hanya memakai pustaka bawaan Python, jadi tidak ada library tambahan yan
 
 
 Panduan Menjalankan
-(Anggota 4: ganti baris ini dengan cara menjalankan)
+Jalankan program dari folder proyek:
+
+```bash
+python kalkulator.py
+```
+
+Ketik nomor menu lalu tekan Enter. Contoh penggunaan:
+
+```
+==============================
+      KALKULATOR PYTHON
+==============================
+
+1. Tambah (+)
+2. Kurang (-)
+...
+0. Keluar
+Pilih menu: 1
+Angka pertama: 2
+Angka kedua: 3
+Hasil: 2 + 3 = 5
+```
+
+Untuk menjalankan tes otomatis:
+
+```bash
+python test_operasi.py
+```
 
 Dokumentasi Teknis
 
