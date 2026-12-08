@@ -14,7 +14,25 @@ Fitur Utama
 - **Tes otomatis:** `test_operasi.py` memeriksa fungsi perhitungan.
 
 Panduan Instalasi
-(Anggota 3: ganti baris ini dengan langkah instalasi)
+1. Pastikan **Python 3** sudah terpasang. Cek dengan:
+   ```bash
+   python --version
+   ```
+2. Pastikan **Git** sudah terpasang:
+   ```bash
+   git --version
+   ```
+3. Unduh (clone) repositori:
+   ```bash
+   git clone https://github.com/gabrielorompis47-ctrl/Kalkulator-kelompok-2.git
+   ```
+4. Masuk ke folder proyek:
+   ```bash
+   cd Kalkulator-kelompok-2
+   ```
+
+Program hanya memakai pustaka bawaan Python, jadi tidak ada library tambahan yang perlu dipasang.
+
 
 Panduan Menjalankan
 (Anggota 4: ganti baris ini dengan cara menjalankan)
