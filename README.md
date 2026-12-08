@@ -1,6 +1,7 @@
 Kalkulator Python
 
 Pendahuluan
+
 Kalkulator Python adalah program berbasis terminal yang membantu pengguna melakukan perhitungan matematika sederhana melalui menu bernomor. Program ini dibuat sebagai proyek kolaborasi kelompok menggunakan Git dan GitHub, dengan setiap anggota mengerjakan fitur pada branch masing-masing.
 Program menerima input angka dari pengguna, memprosesnya dengan fungsi yang sesuai, lalu menampilkan hasil beserta riwayat perhitungan selama program berjalan. Input yang salah dan kesalahan perhitungan, seperti pembagian dengan nol, ditangani dengan pesan yang jelas.
 
