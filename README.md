@@ -1,20 +1,25 @@
-# Kalkulator Python
+Kalkulator Python
 
-Kalkulator berbasis terminal dengan operasi tambah, kurang, kali, bagi,
-pangkat, akar kuadrat, modulus, serta riwayat perhitungan.
+Pendahuluan
+Kalkulator Python adalah program berbasis terminal yang membantu pengguna melakukan perhitungan matematika sederhana melalui menu bernomor. Program ini dibuat sebagai proyek kolaborasi kelompok menggunakan Git dan GitHub, dengan setiap anggota mengerjakan fitur pada branch masing-masing.
+Program menerima input angka dari pengguna, memprosesnya dengan fungsi yang sesuai, lalu menampilkan hasil beserta riwayat perhitungan selama program berjalan. Input yang salah dan kesalahan perhitungan, seperti pembagian dengan nol, ditangani dengan pesan yang jelas.
 
-## Cara Menjalankan
-1. Pastikan Python 3 sudah terinstal (`python --version`)
-2. Clone repo: `git clone https://github.com/gabrielorompis47-ctrl/Kalkulator-kelompok-2.git`
-3. Masuk folder: `cd Kalkulator-kelompok-2`
-4. Jalankan: `python kalkulator.py`
-5. Pilih menu dengan mengetik nomornya
+Fitur Utama
+(Anggota 2: ganti baris ini dengan daftar fitur)
 
-## Anggota dan Kontribusi
-1. Gabrielo Septian Rompis | Menu utama (Maintainer) | README.md, kalkulator.py 
-2. Karen Putri Prasetio Theola | Operasi dasar | operasi.py 
-3. Richardo Reynol Clentin Karamoy | Operasi lanjutan | lanjutan.py 
-4. Lian Christy Felisitas Rattu | Validasi input | validasi.py |
-5. Jonathan Jeremi Imanuel Suoth | Riwayat perhitungan | riwayat.py 
-6. Jessica Arlitha Novena Karongkong | Tampilan | tampilan.py 
-7. Jessica Felice Vricillya | Dokumentasi dan tes |test_operasi.py 
+Panduan Instalasi
+(Anggota 3: ganti baris ini dengan langkah instalasi)
+
+Panduan Menjalankan
+(Anggota 4: ganti baris ini dengan cara menjalankan)
+
+Dokumentasi Teknis
+
+Flowchart
+(Anggota 5: ganti baris ini dengan flowchart)
+
+Penjelasan Flowchart dan Struktur Program
+(Anggota 6: ganti baris ini dengan penjelasan)
+
+Daftar Kontributor
+(Anggota 7: ganti baris ini dengan tabel kontributor)
